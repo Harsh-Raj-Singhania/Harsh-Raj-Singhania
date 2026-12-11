@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hey, I'm Harsh Raj Singhania👋
 
-<!--
-**Harsh-Raj-Singhania/Harsh-Raj-Singhania** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity Researcher | Vulnerability Researcher | Security Enthusiast**
 
-Here are some ideas to get you started:
+I work at the intersection of vulnerability research, reverse engineering, digital forensics and offensive security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My interests include discovering security flaws in real-world software, analyzing attack surfaces, responsible vulnerability disclosure and building tools that make security research more effective.
+
+> ⚠️ **Account notice:** My previous GitHub account [@HarshRajSinghania](https://github.com/HarshRajSinghania) is currently suspended, and I cannot access it. This is my new profile. The suspension is under review with GitHub Support.
+
+---
+
+### 🔬 Areas of Interest
+
+- Vulnerability Research & CVE Hunting
+- Web Application Security & VAPT
+- Reverse Engineering & Malware Analysis
+- Digital Forensics and Incident Response (DFIR)
+- Linux Security & System Internals
+- Cybercrime Investigation
+
+### 📫 Connect
+
+- LinkedIn: [Harsh Raj Singhania](https://www.linkedin.com/in/harsh-raj-singhania/)
+- Medium: [Harsh Raj Singhania](https://medium.com/@harshrajsinghania)
+- Previous GitHub: [@HarshRajSinghania](https://github.com/HarshRajSinghania) (currently suspended)
+
+---
+
+*Building, breaking, researching, and learning — one vulnerability at a time.*
